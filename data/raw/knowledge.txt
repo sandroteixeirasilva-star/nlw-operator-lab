@@ -1,0 +1,7 @@
+Desenvolvimento agentico e uma abordagem em que um sistema de IA usa etapas organizadas para entender uma tarefa, selecionar ferramentas e gerar resposta.
+
+No fluxo basico de um agente, normalmente temos: entrada do usuario, orquestrador, ferramentas de consulta e resposta final.
+
+Em um projeto de estudos, uma boa pratica e separar o preparo de dados da etapa de inferencia para facilitar evolucao e manutencao.
+
+A API Gemini pode ser usada para gerar respostas com base em um prompt enriquecido com contexto relevante.

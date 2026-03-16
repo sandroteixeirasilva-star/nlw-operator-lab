@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NLW Operator Lab</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="card">
+        <h1>NLW Operator Lab</h1>
+        <p>Pratica de fluxo agentico + preparo de dados + Gemini.</p>
+
+        <form id="chat-form">
+          <label for="prompt">Sua pergunta</label>
+          <textarea id="prompt" name="prompt" rows="5" placeholder="Ex: como o orquestrador decide qual contexto usar?"></textarea>
+          <button type="submit">Perguntar</button>
+        </form>
+      </section>
+
+      <section class="card response-card">
+        <h2>Resposta</h2>
+        <p id="meta" class="meta">Aguardando pergunta...</p>
+        <pre id="output"></pre>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

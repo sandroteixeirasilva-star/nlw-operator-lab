@@ -1,0 +1,30 @@
+{
+  "name": "nlw-operator-lab",
+  "version": "1.0.0",
+  "description": "Projeto de estudos: desenvolvimento agentico, preparo de dados e integracao com Gemini",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "prepare-data": "node scripts/prepare-data.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "gemini",
+    "agent",
+    "nlw"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
