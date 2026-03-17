@@ -3,6 +3,7 @@ import cors from "cors";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import chatRouter from "./routes/chat.js";
+import mediaRouter from "./routes/media.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -22,6 +23,7 @@ export function createApp() {
   });
 
   app.use("/api", chatRouter);
+  app.use("/api", mediaRouter);
   app.use(express.static(path.join(__dirname, "../public")));
 
   app.get("*", (_req, res) => {
