@@ -51,6 +51,16 @@ label {
   font-weight: 600;
 }
 
+input {
+  width: 100%;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  background: #0b1220;
+  color: var(--text);
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
 textarea {
   width: 100%;
   border: 1px solid #334155;
@@ -89,4 +99,24 @@ pre {
   border-radius: 10px;
   background: #0b1220;
   border: 1px solid #334155;
+}
+
+.divider {
+  border: 0;
+  border-top: 1px solid #334155;
+  margin: 20px 0;
+}
+
+.clip-actions {
+  margin-top: 16px;
+  padding-top: 10px;
+}
+
+.clip-actions button {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.cloudinary-button {
+  width: 100%;
 }
