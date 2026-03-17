@@ -1,0 +1,12 @@
+{
+  "chat.fontSize": 18,
+  "editor.fontSize": 18,
+  "terminal.integrated.fontSize": 16,
+  "zenMode.hideActivityBar": true,
+  "zenMode.centerLayout": false,
+  "zenMode.fullScreen": false,
+  "zenMode.hideLineNumbers": true,
+  "zenMode.showTabs": "none",
+  "zenMode.silentNotifications": true,
+  "chat.tools.terminal.outputLocation": "chat"
+}
