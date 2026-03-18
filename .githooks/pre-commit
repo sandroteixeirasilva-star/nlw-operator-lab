@@ -1,0 +1,19 @@
+#!/usr/bin/env sh
+set -eu
+
+# Blocks commits that include likely API keys or tokens in staged additions.
+SECRET_PATTERN='AIza[0-9A-Za-z_-]{20,}|ghp_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9_-]{20,}|x-goog-api-key[[:space:]]*[:=][[:space:]]*[A-Za-z0-9_-]{10,}|GEMINI_API_KEY[[:space:]]*[:=][[:space:]]*[A-Za-z0-9_-]{10,}'
+
+STAGED_DIFF="$(git diff --cached --unified=0 --no-color --diff-filter=ACMR)"
+
+# Only inspect added lines, ignoring file headers like +++.
+ADDED_LINES="$(printf '%s' "$STAGED_DIFF" | grep -E '^\+[^+]' || true)"
+
+if printf '%s' "$ADDED_LINES" | grep -E "$SECRET_PATTERN" >/dev/null 2>&1; then
+  echo "[pre-commit] Possivel segredo detectado nas mudancas staged."
+  echo "[pre-commit] Revise os arquivos e remova chaves/tokens antes do commit."
+  echo "[pre-commit] Dica: use .env (ja ignorado no git) para segredos locais."
+  exit 1
+fi
+
+exit 0
